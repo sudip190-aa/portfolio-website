@@ -1,374 +1,480 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portfolio | Sudip Paudel</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-</head>
-<body>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
     <!-- Navigation -->
     <nav class="navbar" id="navbar">
-        <div class="container">
-            <a href="#home" class="logo">Portfo<span>lio.</span></a>
-            <ul class="nav-links">
-                <li><a href="#home" class="active">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <div class="hamburger" id="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
+      <div class="container">
+        <a href="#home" class="logo">Portfo<span>lio.</span></a>
+        <ul class="nav-links">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
         </div>
+      </div>
     </nav>
 
     <!-- Hero Section -->
     <section class="hero" id="home">
-        <div class="hero-content">
-            <span class="hero-greeting">Hello, I'm</span>
-            <h1 class="hero-name">Sudip Paudel</h1>
-            <h2 class="hero-title">2nd Year BIT Student</h2>
-            <p class="hero-description">I build beautiful, responsive websites and applications while learning new technologies. Currently exploring web development and software engineering.</p>
-            <div class="hero-buttons">
-                <a href="#projects" class="btn btn-primary">View My Work</a>
-                <a href="#contact" class="btn btn-secondary">Contact Me</a>
-            </div>
-            <div class="social-links">
-                <a href="https://github.com/sudip190-aa" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://www.linkedin.com/in/sudip-paudel-690abd/" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                <a href="https://www.instagram.com/not_sudeep/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-            </div>
+      <div class="hero-content">
+        <span class="hero-greeting">Hello, I'm</span>
+        <h1 class="hero-name">Sudip Paudel</h1>
+        <h2 class="hero-title">2nd Year BIT Student</h2>
+        <p class="hero-description">
+          I build beautiful, responsive websites and applications while learning
+          new technologies. Currently exploring web development and software
+          engineering.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-secondary">Contact Me</a>
         </div>
-        <div class="hero-image">
-            <div class="image-wrapper">
-                <div class="shape shape-1"></div>
-                <div class="shape shape-2"></div>
-                <div class="profile-image">
-                    <!-- Replace the src below with your own photo -->
-                    <img src="images/profile.jpg" alt="Sudip Paudel" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-                    <i class="fas fa-user" style="display: none;"></i>
-                </div>
-            </div>
+        <div class="social-links">
+          <a href="https://github.com/sudip190-aa" aria-label="GitHub"
+            ><i class="fab fa-github"></i
+          ></a>
+          <a
+            href="https://www.linkedin.com/in/sudip-paudel-690abd/"
+            aria-label="LinkedIn"
+            ><i class="fab fa-linkedin-in"></i
+          ></a>
+          <a href="https://www.instagram.com/not_sudeep/" aria-label="Instagram"
+            ><i class="fab fa-instagram"></i
+          ></a>
         </div>
-        <a href="#about" class="scroll-down">
-            <i class="fas fa-chevron-down"></i>
-        </a>
+      </div>
+      <div class="hero-image">
+        <div class="image-wrapper">
+          <div class="shape shape-1"></div>
+          <div class="shape shape-2"></div>
+          <div class="profile-image">
+            <!-- Replace the src below with your own photo -->
+            <img
+              src="images/profile.jpg"
+              alt="Sudip Paudel"
+              onerror="
+                this.style.display = 'none';
+                this.nextElementSibling.style.display = 'flex';
+              "
+            />
+            <i class="fas fa-user" style="display: none"></i>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-down">
+        <i class="fas fa-chevron-down"></i>
+      </a>
     </section>
 
     <!-- About Section -->
     <section class="about" id="about">
-        <div class="container">
-            <h2 class="section-title">About <span>Me</span></h2>
-            <div class="about-content">
-                <div class="about-image">
-                    <div class="image-box">
-                        <i class="fas fa-code"></i>
-                    </div>
-                </div>
-                <div class="about-text">
-                    <h3>Aspiring Web Developer</h3>
-                    <p>I'm a 2nd semester BIT student passionate about web development and software engineering. I love building websites and learning new technologies.</p>
-                    <p>My journey started with curiosity in programming, and now I'm actively working on projects to build practical skills and create meaningful digital experiences.</p>
-                    <div class="about-stats">
-                        <div class="stat">
-                            <span class="stat-number">10+</span>
-                            <span class="stat-label">Projects Completed</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-number">2nd</span>
-                            <span class="stat-label">Year</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-number">5+</span>
-                            <span class="stat-label">Technologies Learned</span>
-                        </div>
-                    </div>
-                    <a href="#" class="btn btn-primary">Download CV</a>
-                </div>
+      <div class="container">
+        <h2 class="section-title">About <span>Me</span></h2>
+        <div class="about-content">
+          <div class="about-image">
+            <div class="image-box">
+              <i class="fas fa-code"></i>
             </div>
+          </div>
+          <div class="about-text">
+            <h3>Aspiring Web Developer</h3>
+            <p>
+              I'm a 2nd Year BIT student passionate about web development
+              and software engineering. I love building websites and learning
+              new technologies.
+            </p>
+            <p>
+              My journey started with curiosity in programming, and now I'm
+              actively working on projects to build practical skills and create
+              meaningful digital experiences.
+            </p>
+            <div class="about-stats">
+              <div class="stat">
+                <span class="stat-number">10+</span>
+                <span class="stat-label">Projects Completed</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">2nd</span>
+                <span class="stat-label">Year</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">5+</span>
+                <span class="stat-label">Technologies Learned</span>
+              </div>
+            </div>
+            <a href="#" class="btn btn-primary">Download CV</a>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- Skills Section -->
     <section class="skills" id="skills">
-        <div class="container">
-            <h2 class="section-title">My <span>Skills</span></h2>
-            <p class="section-subtitle">Technologies and tools I work with</p>
-            <div class="skills-grid">
-                <div class="skill-card">
-                    <div class="skill-icon">
-                        <i class="fab fa-html5"></i>
-                    </div>
-                    <h3>HTML5</h3>
-                    <div class="skill-progress">
-                        <div class="progress-bar" style="--progress: 95%"></div>
-                    </div>
-                    <span class="skill-percentage">95%</span>
-                </div>
-                <div class="skill-card">
-                    <div class="skill-icon">
-                        <i class="fab fa-css3-alt"></i>
-                    </div>
-                    <h3>CSS3</h3>
-                    <div class="skill-progress">
-                        <div class="progress-bar" style="--progress: 90%"></div>
-                    </div>
-                    <span class="skill-percentage">90%</span>
-                </div>
-                <div class="skill-card">
-                    <div class="skill-icon">
-                        <i class="fab fa-js"></i>
-                    </div>
-                    <h3>JavaScript</h3>
-                    <div class="skill-progress">
-                        <div class="progress-bar" style="--progress: 85%"></div>
-                    </div>
-                    <span class="skill-percentage">85%</span>
-                </div>
-                <div class="skill-card">
-                    <div class="skill-icon">
-                        <i class="fab fa-react"></i>
-                    </div>
-                    <h3>React</h3>
-                    <div class="skill-progress">
-                        <div class="progress-bar" style="--progress: 80%"></div>
-                    </div>
-                    <span class="skill-percentage">80%</span>
-                </div>
-                <div class="skill-card">
-                    <div class="skill-icon">
-                        <i class="fab fa-node-js"></i>
-                    </div>
-                    <h3>Node.js</h3>
-                    <div class="skill-progress">
-                        <div class="progress-bar" style="--progress: 75%"></div>
-                    </div>
-                    <span class="skill-percentage">75%</span>
-                </div>
-                <div class="skill-card">
-                    <div class="skill-icon">
-                        <i class="fab fa-python"></i>
-                    </div>
-                    <h3>Python</h3>
-                    <div class="skill-progress">
-                        <div class="progress-bar" style="--progress: 70%"></div>
-                    </div>
-                    <span class="skill-percentage">70%</span>
-                </div>
-                <div class="skill-card">
-                    <div class="skill-icon">
-                        <i class="fas fa-database"></i>
-                    </div>
-                    <h3>SQL</h3>
-                    <div class="skill-progress">
-                        <div class="progress-bar" style="--progress: 75%"></div>
-                    </div>
-                    <span class="skill-percentage">75%</span>
-                </div>
-                <div class="skill-card">
-                    <div class="skill-icon">
-                        <i class="fab fa-git-alt"></i>
-                    </div>
-                    <h3>Git</h3>
-                    <div class="skill-progress">
-                        <div class="progress-bar" style="--progress: 85%"></div>
-                    </div>
-                    <span class="skill-percentage">85%</span>
-                </div>
+      <div class="container">
+        <h2 class="section-title">My <span>Skills</span></h2>
+        <p class="section-subtitle">Technologies and tools I work with</p>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i class="fab fa-html5"></i>
             </div>
+            <h3>HTML5</h3>
+            <div class="skill-progress">
+              <div class="progress-bar" style="--progress: 95%"></div>
+            </div>
+            <span class="skill-percentage">95%</span>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i class="fab fa-css3-alt"></i>
+            </div>
+            <h3>CSS3</h3>
+            <div class="skill-progress">
+              <div class="progress-bar" style="--progress: 90%"></div>
+            </div>
+            <span class="skill-percentage">90%</span>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i class="fab fa-js"></i>
+            </div>
+            <h3>JavaScript</h3>
+            <div class="skill-progress">
+              <div class="progress-bar" style="--progress: 85%"></div>
+            </div>
+            <span class="skill-percentage">85%</span>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i class="fab fa-react"></i>
+            </div>
+            <h3>React</h3>
+            <div class="skill-progress">
+              <div class="progress-bar" style="--progress: 80%"></div>
+            </div>
+            <span class="skill-percentage">80%</span>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i class="fab fa-node-js"></i>
+            </div>
+            <h3>Node.js</h3>
+            <div class="skill-progress">
+              <div class="progress-bar" style="--progress: 75%"></div>
+            </div>
+            <span class="skill-percentage">75%</span>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i class="fab fa-wordpress"></i>
+            </div>
+            <h3>WordPress</h3>
+            <div class="skill-progress">
+              <div class="progress-bar" style="--progress: 70%"></div>
+            </div>
+            <span class="skill-percentage">80%</span>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i class="fas fa-database"></i>
+            </div>
+            <h3>SQL</h3>
+            <div class="skill-progress">
+              <div class="progress-bar" style="--progress: 75%"></div>
+            </div>
+            <span class="skill-percentage">75%</span>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i class="fab fa-git-alt"></i>
+            </div>
+            <h3>Git</h3>
+            <div class="skill-progress">
+              <div class="progress-bar" style="--progress: 85%"></div>
+            </div>
+            <span class="skill-percentage">85%</span>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- Projects Section -->
     <section class="projects" id="projects">
-        <div class="container">
-            <h2 class="section-title">My <span>Projects</span></h2>
-            <p class="section-subtitle">Some of my recent work</p>
-            <div class="projects-grid">
-                <article class="project-card">
-                    <div class="project-image">
-                        <i class="fas fa-laptop-code"></i>
-                    </div>
-                    <div class="project-content">
-                        <h3>E-Commerce Platform</h3>
-                        <p>A full-featured online store with shopping cart, payment integration, and admin dashboard.</p>
-                        <div class="project-tags">
-                            <span>React</span>
-                            <span>Node.js</span>
-                            <span>MongoDB</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
-                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live</a>
-                        </div>
-                    </div>
-                </article>
-                <article class="project-card">
-                    <div class="project-image">
-                        <i class="fas fa-mobile-alt"></i>
-                    </div>
-                    <div class="project-content">
-                        <h3>Hotel Booking website </h3>
-                        <p>A responsive website for booking hotel rooms with user authentication and payment integration.</p>
-                        <div class="project-tags">
-                            <span>React</span>
-                            <span>TailwindCSS</span>
-                            <span>JavaScript</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
-                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live</a>
-                        </div>
-                    </div>
-                </article>
-                <article class="project-card">
-                    <div class="project-image">
-                        <i class="fas fa-utensils"></i>
-                    </div>
-                    <div class="project-content">
-                        <h3>Restaurant Website</h3>
-                        <p>Beautiful restaurant website with online reservations and menu showcase.</p>
-                        <div class="project-tags">
-                            <span>HTML</span>
-                            <span>SCSS</span>
-                            <span>JS</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
-                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live</a>
-                        </div>
-                    </div>
-                </article>
-                <article class="project-card">
-                    <div class="project-image">
-                        <i class="fas fa-plane-departure"></i>
-                    </div>
-                    <div class="project-content">
-                        <h3>Tourism Website</h3>
-                        <p>A responsive website showcasing travel destinations with interactive maps and booking features.</p>
-                        <div class="project-tags">
-                            <span>React</span>
-                            <span>TailwindCSS</span>
-                            <span>Node.js</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
-                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live</a>
-                        </div>
-                    </div>
-                </article>
-                <article class="project-card">
-                    <div class="project-image">
-                        <i class="fas fa-comments"></i>
-                    </div>
-                    <div class="project-content">
-                        <h3>Expenses Tracker</h3>
-                        <p>Web application for tracking personal and business expenses with categorization and reporting.</p>
-                        <div class="project-tags">
-                            <span>React</span>
-                            <span>TailwindCSS</span>
-                            <span>Node.js</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
-                            <a href="https://daily-expenses-trackerr.netlify.app/" class="project-link"><i class="fas fa-external-link-alt"></i> Live</a>
-                        </div>
-                    </div>
-                </article>
+      <div class="container">
+        <h2 class="section-title">My <span>Projects</span></h2>
+        <p class="section-subtitle">Some of my recent work</p>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-image">
+              <i class="fas fa-laptop-code"></i>
             </div>
+            <div class="project-content">
+              <h3>E-Commerce Platform</h3>
+              <p>
+                A full-featured online store with shopping cart, payment
+                integration, and admin dashboard.
+              </p>
+              <div class="project-tags">
+                <span>React</span>
+                <span>Node.js</span>
+                <span>MongoDB</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link"
+                  ><i class="fab fa-github"></i> Code</a
+                >
+                <a href="#" class="project-link"
+                  ><i class="fas fa-external-link-alt"></i> Live</a
+                >
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-image">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <div class="project-content">
+              <h3>Hotel Booking website</h3>
+              <p>
+                A responsive website for booking hotel rooms with user
+                authentication and payment integration.
+              </p>
+              <div class="project-tags">
+                <span>React</span>
+                <span>TailwindCSS</span>
+                <span>JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/sudip190-aa/my-react-project" class="project-link"
+                  ><i class="fab fa-github"></i> Code</a
+                >
+                <a href="https://hotel-barahi.vercel.app/" class="project-link"
+                  ><i class="fas fa-external-link-alt"></i> Live</a
+                >
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-image">
+              <i class="fas fa-utensils"></i>
+            </div>
+            <div class="project-content">
+              <h3>Restaurant Website</h3>
+              <p>
+                Beautiful restaurant website with online reservations and menu
+                showcase.
+              </p>
+              <div class="project-tags">
+                <span>HTML</span>
+                <span>SCSS</span>
+                <span>JS</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link"
+                  ><i class="fab fa-github"></i> Code</a
+                >
+                <a href="#" class="project-link"
+                  ><i class="fas fa-external-link-alt"></i> Live</a
+                >
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-image">
+              <i class="fas fa-plane-departure"></i>
+            </div>
+            <div class="project-content">
+              <h3>Tourism Website</h3>
+              <p>
+                A responsive website showcasing travel destinations with
+                interactive maps and booking features.
+              </p>
+              <div class="project-tags">
+                <span>React</span>
+                <span>TailwindCSS</span>
+                <span>Node.js</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link"
+                  ><i class="fab fa-github"></i> Code</a
+                >
+                <a href="#" class="project-link"
+                  ><i class="fas fa-external-link-alt"></i> Live</a
+                >
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-image">
+              <i class="fas fa-comments"></i>
+            </div>
+            <div class="project-content">
+              <h3>Expenses Tracker</h3>
+              <p>
+                Web application for tracking personal and business expenses with
+                categorization and reporting.
+              </p>
+              <div class="project-tags">
+                <span>React</span>
+                <span>TailwindCSS</span>
+                <span>Node.js</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link"
+                  ><i class="fab fa-github"></i> Code</a
+                >
+                <a
+                  href="https://daily-expenses-trackerr.netlify.app/"
+                  class="project-link"
+                  ><i class="fas fa-external-link-alt"></i> Live</a
+                >
+              </div>
+            </div>
+          </article>
         </div>
+      </div>
     </section>
 
     <!-- Contact Section -->
     <section class="contact" id="contact">
-        <div class="container">
-            <h2 class="section-title">Contact <span>Me</span></h2>
-            <p class="section-subtitle">Let's work together</p>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-envelope"></i>
-                        </div>
-                        <div class="contact-details">
-                            <h3>Email</h3>
-                            <p>sudippaudel777@gmail.com</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-phone"></i>
-                        </div>
-                        <div class="contact-details">
-                            <h3>Phone</h3>
-                            <p>+977 9745980621</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-map-marker-alt"></i>
-                        </div>
-                        <div class="contact-details">
-                            <h3>Location</h3>
-                            <p>Kathmandu, Nepal</p>
-                        </div>
-                    </div>
-                </div>
-                <form class="contact-form" id="contactForm">
-                    <div class="form-group">
-                        <input type="text" name="name" id="name" required placeholder=" ">
-                        <label for="name">Your Name</label>
-                    </div>
-                    <div class="form-group">
-                        <input type="email" name="email" id="email" required placeholder=" ">
-                        <label for="email">Your Email</label>
-                    </div>
-                    <div class="form-group">
-                        <input type="text" name="subject" id="subject" required placeholder=" ">
-                        <label for="subject">Subject</label>
-                    </div>
-                    <div class="form-group">
-                        <textarea name="message" id="message" rows="5" required placeholder=" "></textarea>
-                        <label for="message">Your Message</label>
-                    </div>
-                    <button type="submit" class="btn btn-primary">
-                        <span>Send Message</span>
-                        <i class="fas fa-paper-plane"></i>
-                    </button>
-                </form>
+      <div class="container">
+        <h2 class="section-title">Contact <span>Me</span></h2>
+        <p class="section-subtitle">Let's work together</p>
+        <div class="contact-content">
+          <div class="contact-info">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-details">
+                <h3>Email</h3>
+                <p>sudippaudel777@gmail.com</p>
+              </div>
             </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div class="contact-details">
+                <h3>Phone</h3>
+                <p>+977 9745980621</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="contact-details">
+                <h3>Location</h3>
+                <p>Kathmandu, Nepal</p>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <input
+                type="text"
+                name="name"
+                id="name"
+                required
+                placeholder=" "
+              />
+              <label for="name">Your Name</label>
+            </div>
+            <div class="form-group">
+              <input
+                type="email"
+                name="email"
+                id="email"
+                required
+                placeholder=" "
+              />
+              <label for="email">Your Email</label>
+            </div>
+            <div class="form-group">
+              <input
+                type="text"
+                name="subject"
+                id="subject"
+                required
+                placeholder=" "
+              />
+              <label for="subject">Subject</label>
+            </div>
+            <div class="form-group">
+              <textarea
+                name="message"
+                id="message"
+                rows="5"
+                required
+                placeholder=" "
+              ></textarea>
+              <label for="message">Your Message</label>
+            </div>
+            <button type="submit" class="btn btn-primary">
+              <span>Send Message</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
         </div>
+      </div>
     </section>
 
     <!-- Footer -->
     <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo">
-                    <a href="#home">Portfo<span>lio.</span></a>
-                </div>
-                <div class="footer-social">
-                    <a href="https://github.com/sudip190-aa" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/sudip-paudel-690abd/" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                    
-                    <a href="https://www.instagram.com/not_sudeep/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                </div>
-                <p class="footer-text">&copy; 2026 Sudip Paudel. All rights reserved.</p>
-            </div>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo">
+            <a href="#home">Portfo<span>lio.</span></a>
+          </div>
+          <div class="footer-social">
+            <a href="https://github.com/sudip190-aa" aria-label="GitHub"
+              ><i class="fab fa-github"></i
+            ></a>
+            <a
+              href="https://www.linkedin.com/in/sudip-paudel-690abd/"
+              aria-label="LinkedIn"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+
+            <a
+              href="https://www.instagram.com/not_sudeep/"
+              aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+          </div>
+          <p class="footer-text">
+            &copy; 2026 Sudip Paudel. All rights reserved.
+          </p>
         </div>
-        <a href="#home" class="back-to-top" id="backToTop">
-            <i class="fas fa-arrow-up"></i>
-        </a>
+      </div>
+      <a href="#home" class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+      </a>
     </footer>
 
     <script src="js/script.js"></script>
-</body>
+  </body>
 </html>

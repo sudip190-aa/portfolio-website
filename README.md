@@ -59,7 +59,7 @@ portfolio-website/
 │   └── script.js       # JavaScript functionality
 ├── images/
 │   └── profile.jpg     # Profile image
-└── README.md           # This file
+└── README.md           # All Project Details
 ```
 
 ---
